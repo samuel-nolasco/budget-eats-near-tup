@@ -64,88 +64,91 @@
         </tr>
     </table>
 
-    <h2>Order Enquiry</h2>
+    <h2>Suggest a Place</h2>
+
+    <p>
+        Know a good place that should be added to our guide?
+        Recommend it below!
+    </p>
 
     <form>
 
-        <label for="quantity">Quantity</label>
-        <input type="number"
-               id="quantity"
-               name="quantity"
-               min="1"
-               max="20"
+        <label for="place-name">Place name</label>
+        <input type="text"
+               id="place-name"
+               name="place-name"
                required>
 
         <br><br>
 
         <fieldset>
-            <legend>Delivery method</legend>
+            <legend>Category</legend>
 
             <input type="radio"
-                   id="pickup"
-                   name="delivery"
-                   value="pickup"
+                   id="food"
+                   name="category"
+                   value="food"
                    required>
-            <label for="pickup">Pick up</label>
+            <label for="food">Food</label>
 
             <br>
 
             <input type="radio"
-                   id="delivery"
-                   name="delivery"
-                   value="delivery">
-            <label for="delivery">Delivery</label>
+                   id="study-spot"
+                   name="category"
+                   value="study-spot">
+            <label for="study-spot">Study Spot</label>
 
             <br>
 
             <input type="radio"
-                   id="meetup"
-                   name="delivery"
-                   value="meetup">
-            <label for="meetup">Meet-up</label>
+                   id="outdoors"
+                   name="category"
+                   value="outdoors">
+            <label for="outdoors">Outdoors</label>
 
         </fieldset>
 
         <br>
 
         <fieldset>
-            <legend>Optional extras</legend>
+            <legend>What's good about it?</legend>
 
             <input type="checkbox"
-                   id="extra-rice"
-                   name="extras"
-                   value="extra-rice">
-            <label for="extra-rice">Extra rice</label>
+                   id="affordable"
+                   name="good-points"
+                   value="affordable">
+            <label for="affordable">Affordable</label>
 
             <br>
 
             <input type="checkbox"
-                   id="extra-sauce"
-                   name="extras"
-                   value="extra-sauce">
-            <label for="extra-sauce">Extra sauce</label>
+                   id="good-wifi"
+                   name="good-points"
+                   value="good-wifi">
+            <label for="good-wifi">Good Wi-Fi</label>
 
             <br>
 
             <input type="checkbox"
-                   id="drink"
-                   name="extras"
-                   value="drink">
-            <label for="drink">Add a drink</label>
+                   id="quiet"
+                   name="good-points"
+                   value="quiet">
+            <label for="quiet">Quiet</label>
 
         </fieldset>
 
         <br>
 
-        <label for="contact-email">Contact email</label>
+        <label for="suggest-email">Contact email</label>
         <input type="email"
-               id="contact-email"
-               name="contact-email"
+               id="suggest-email"
+               name="suggest-email"
                required>
 
         <br><br>
 
-        <button type="submit">Send order enquiry</button>
+        <button type="submit">Send suggestion</button>
 
     </form>
 
